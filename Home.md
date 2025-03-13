@@ -35,6 +35,7 @@ Right-click ammo items to replenish ammo. Creative players can use **Creative Am
 - Sneak + Left-click: Cycle ammo types (All → Handgun → Rifle → Sniper → Shotgun → Heavy).
 - Sneak + Right-click: Store ammo. Right-click (non-sneak): Retrieve ammo.
 - Death Drop: If enabled, a special ammo box drops on death (disappears after use).
+- Craft with ammo items to store ammo items directly into the box. When ammo type is not All, you can take out ammos from the ammo box by crafting.
 
 Other unique ammo types (e.g., Taser Electrodes, Javelin Missiles) are explained in later sections.  
 
@@ -203,9 +204,21 @@ Added minerals:
 
 #### Vehicles  
 
-Most vehicles are stored in **Containers**. Use a **Crowbar** to deploy/retrieve them. 
+Most vehicles are stored in **Containers**. Use a **Crowbar** to deploy/retrieve them.
 
 Most vehicles need power to work. Put down a **Charge Station** and then insert food or fuel, or just power the charge station with other mod's devices, then it will charge nearby vehicles.
+
+#### Seat Change
+
+On multi-seat vehicles, you can press num keys while holding shift to change your seat. 
+
+#### Weapons
+
+When weapons are available on one seat, you can press num keys or scroll your mouse wheel to change your current weapon.
+
+Different weapons need different ammos(except annihilator consumes FE energy). You need to put your ammo or your ammo box in the vehicle's inventory(or your own inventory if the vehicle doesn't have one), then your vehicle will recognize the ammo, and then you can fire your weapons.
+
+You can also put a creative ammo box in YOUR inventory to provide infinity ammo.
 
 ##### Drone  
 
