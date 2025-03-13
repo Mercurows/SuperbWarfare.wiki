@@ -3,10 +3,10 @@ Note: This wiki is still WIP
 ## Mod Introduction  
 
 #### Basic Information  
-**Superb Warfare** is a firearms mod for Minecraft Forge 1.20.1, featuring dozens of guns, diverse heavy weapons and vehicles, and various combat equipment.  
+**Superb Warfare** is a warfare mod for Minecraft Forge 1.20.1, featuring dozens of guns, diverse heavy weapons and vehicles, and various combat equipment.  
 
 #### Development Background  
-In 2023, Minecraft released version 1.20.1, but there were no high-quality firearm mods like TAC available. The lead developer initially created a prototype mod called *target* using MCR. Later, with the help of two programmers, the team abandoned MCR and switched to formal code development.  
+In 2023, Minecraft released version 1.20.1, but there were no high-quality gun mods like TAC available. The lead developer initially created a prototype mod called *target* using MCR. Later, with the help of two programmers, the team abandoned MCR and switched to formal code development.  
 
 **Why "Superb"?**  
 One developer studied in a university "卓越工程师班" (Superb Engineer Program), but the program's quality was ironically poor—most graduates couldn’t even unzip files after four years of Java training. As a self-deprecating joke about the mod’s origins, the team named it "Superb Warfare."  
@@ -17,10 +17,10 @@ One developer studied in a university "卓越工程师班" (Superb Engineer Prog
 
 ### Ammo & Firearms  
 
-#### Ammunition  
+#### Ammo
 Weapons require ammo stored as data on players. There are **5 basic ammo types**:  
 
-- **Pistol Ammo**  
+- **Handgun Ammo**  
 - **Rifle Ammo**  
 - **Sniper Ammo**  
 - **Shotgun Ammo**  
@@ -31,26 +31,26 @@ Right-click ammo items to replenish ammo. Creative players can use **Creative Am
 ------  
 
 **Ammo Boxes (Item):**  
-- Craftable, reusable containers for storing ammo.  
-- Sneak + Left-click: Cycle ammo types (All → Pistol → Rifle → Sniper → Shotgun → Heavy).  
-- Sneak + Right-click: Store ammo. Right-click (non-sneak): Retrieve ammo.  
-- Death Drop: If enabled, a special ammo box drops on death (disappears after use).  
+- Craftable, reusable containers for storing ammo.
+- Sneak + Left-click: Cycle ammo types (All → Handgun → Rifle → Sniper → Shotgun → Heavy).
+- Sneak + Right-click: Store ammo. Right-click (non-sneak): Retrieve ammo.
+- Death Drop: If enabled, a special ammo box drops on death (disappears after use).
 
 Other unique ammo types (e.g., Taser Electrodes, Javelin Missiles) are explained in later sections.  
 
 ---
 
-#### Firearms  
+#### Guns
 
 ##### Crafting  
-All firearms (except *Abekiri*) require **Firearm Blueprints** found in loot chests. Blueprints have four rarity tiers:  
+All guns (except *Abekiri*) require **Gun Blueprints** found in loot chests. Blueprints have four rarity tiers:  
 
 - Common (White)  
 - Rare (Blue)  
 - Epic (Purple)  
-- Mythic (Orange)  
+- Legendary (Orange)  
 
-Higher-tier blueprints are rarer. Duplicate blueprints via crafting.  
+Higher-tier blueprints are rarer. You can duplicate blueprints via crafting.  
 
 **Crafting Process:**  
 
@@ -63,8 +63,8 @@ Higher-tier blueprints are rarer. Duplicate blueprints via crafting.
 
 - **Left-click**: Fire.  
 - **Hold Right-click**: Aim (toggleable in settings).  
-- **R**: Reload.  
-- **N**: Switch fire mode.  
+- **R**: Reload.
+- **N**: Switch fire mode.
 - **Left Ctrl** (while aiming): Hold breath.  
 - **X**: Interact with blocks/entities.  
 - **Page Up/Down**: Adjust sensitivity.  
@@ -76,7 +76,7 @@ Higher-tier blueprints are rarer. Duplicate blueprints via crafting.
 
 ------  
 
-##### Firearm Info  
+##### Gun Info  
 
 HUD displays:  
 - Name, ammo type, icon, fire mode, current mag/ammo count.  
@@ -110,26 +110,26 @@ Gain XP by dealing damage/killing mobs. Every **2 levels** grant 1 upgrade point
 
 #### Weapon Mods  
 
-Inspired by *Destiny 2*’s Perk system. Three mod types: **Ammo**, **Utility**, and **Damage**. Each firearm can equip one of each type.  
+Inspired by *Destiny 2*’s Perk system. There are 3 perk types: **Ammo**, **Functional**, and **Damage**. Each gun can equip one of each type.  
 
-##### Gunsmith Station  
+##### Gun Reforge Table
 
-Crafted with **Ancient Processors** (found in Ancient Cities).  
-- Left slot: Place firearm.  
-- Middle slots: Insert mods. Use +/- buttons to adjust mod levels (max 50).  
-- Click "Reforge" to apply. Removing mods refunds upgrade points.  
-
-------  
-
-##### Mod Effects  
-
-Mods alter weapon stats (e.g., *Armor-Piercing Rounds* increases bullet velocity but reduces damage). Hold **Shift** to view mod details in tooltips.  
+Crafted with **Ancient CPU** (found in Ancient Cities).  
+- Left slot: Place guns.  
+- Middle slots: Insert perks. Use +/- buttons to adjust perk levels (The max level is 50).  
+- Click "Reforge" to apply. Removing perks refunds upgrade points.  
 
 ------  
 
-##### Obtaining Mods  
+##### Perks Effects  
 
-Some mods are craftable; others are sold by **Armorer Villagers** (also trade ammo, grenades, and blueprints).  
+Perks alter weapon stats (e.g., *Armor-Piercing Rounds* increases bullet velocity but reduces damage). Hold **Shift** to view perk details in tooltips.  
+
+------  
+
+##### Obtaining Perks
+
+Some perks are craftable; others are sold by **Armorer Villagers** (also trade ammo, grenades, and blueprints).  
 
 ---
 
