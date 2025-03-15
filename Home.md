@@ -9,7 +9,7 @@ Note: This wiki is still WIP
 In 2023, Minecraft released version 1.20.1, but there were no high-quality gun mods like TAC available. The lead developer initially created a prototype mod called *target* using MCR. Later, with the help of two programmers, the team abandoned MCR and switched to formal code development.  
 
 **Why "Superb"?**  
-One developer studied in a university "卓越工程师班" (Superb Engineer Program), but the program's quality was ironically poor—most graduates couldn’t even unzip files after four years of Java training. As a self-deprecating joke about the mod’s origins, the team named it "Superb Warfare."  
+One developer studied in a university's "卓越工程师班" (Superb Engineer Program), but the program's quality was ironically poor — most graduates couldn’t even unzip files after four years of Java training. As a self-deprecating joke about the mod’s origins, the team named it "Superb Warfare."  
 
 ---
 
@@ -44,7 +44,7 @@ Other unique ammo types (e.g., Taser Electrodes, Javelin Missiles) are explained
 #### Guns
 
 ##### Crafting  
-All guns (except *Abekiri*) require **Gun Blueprints** found in loot chests. Blueprints have four rarity tiers:  
+All guns (except *Homemade Shotgun*) require **Gun Blueprints** found in loot chests. Blueprints have four rarity tiers:  
 
 - Common (White)  
 - Rare (Blue)  
@@ -151,7 +151,7 @@ Some perks are craftable; others are sold by **Armorer Villagers** (also trade a
 - Adjust RPM (300–2400) via mouse wheel.  
 - Overheats during sustained fire. Water/snow slows overheating; fire accelerates it.  
 
-##### Posek Compound Bow  
+##### Pocek Compound Bow  
 
 - Uses vanilla arrows.  
 - Hip-fire: Shotgun spread. Aimed: Single projectile.  
@@ -210,7 +210,7 @@ Most vehicles need power to work. Put down a **Charge Station** and then insert 
 
 #### Seat Change
 
-On multi-seat vehicles, you can press num keys while holding shift to change your seat. 
+On multi-seat vehicles, you can press num keys while sneaking to change your seat. 
 
 #### Weapons
 
