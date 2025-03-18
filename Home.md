@@ -1,14 +1,18 @@
+
 Note: This wiki is still WIP
 
 ## Mod Introduction  
 
-#### Basic Information  
+### Basic Information  
+
 **Superb Warfare** is a warfare mod for Minecraft Forge 1.20.1, featuring dozens of guns, diverse heavy weapons and vehicles, and various combat equipment.  
 
-#### Development Background  
+### Development Background  
+
 In 2023, Minecraft released version 1.20.1, but there were no high-quality gun mods like TAC available. The lead developer initially created a prototype mod called *target* using MCR. Later, with the help of two programmers, the team abandoned MCR and switched to formal code development.  
 
-**Why "Superb"?**  
+### **Why "Superb"?**  
+
 One developer studied in a university's "卓越工程师班" (Superb Engineer Program), but the program's quality was ironically poor — most graduates couldn’t even unzip files after four years of Java training. As a self-deprecating joke about the mod’s origins, the team named it "Superb Warfare."  
 
 ---
@@ -18,6 +22,7 @@ One developer studied in a university's "卓越工程师班" (Superb Engineer Pr
 ### Ammo & Firearms  
 
 #### Ammo
+
 Weapons require ammo stored as data on players. There are **5 basic ammo types**:  
 
 - **Handgun Ammo**  
@@ -28,9 +33,10 @@ Weapons require ammo stored as data on players. There are **5 basic ammo types**
 
 Right-click ammo items to replenish ammo. Creative players can use **Creative Ammo Boxes** (unlimited ammo when kept in inventory).  
 
-------  
+---
 
 **Ammo Boxes (Item):**  
+
 - Craftable, reusable containers for storing ammo.
 - Sneak + Left-click: Cycle ammo types (All → Handgun → Rifle → Sniper → Shotgun → Heavy).
 - Sneak + Right-click: Store ammo. Right-click (non-sneak): Retrieve ammo.
@@ -44,6 +50,7 @@ Other unique ammo types (e.g., Taser Electrodes, Javelin Missiles) are explained
 #### Guns
 
 ##### Crafting  
+
 All guns (except *Homemade Shotgun*) require **Gun Blueprints** found in loot chests. Blueprints have four rarity tiers:  
 
 - Common (White)  
@@ -58,7 +65,7 @@ Higher-tier blueprints are rarer. You can duplicate blueprints via crafting.
 1. Place a blueprint in a **Smithing Table**.  
 2. Add a tier-matched **Material Pack** and crafting ingredient.  
 
-------  
+---
 
 ##### Controls (Default Keybinds)  
 
@@ -75,14 +82,15 @@ Higher-tier blueprints are rarer. You can duplicate blueprints via crafting.
 - **Mouse Wheel**: Adjust scope zoom or switch scopes, switch weapons on vehicles.  
 - **Left Alt**: Dismount vehicles
 
-------  
+---
 
 ##### Gun Info  
 
 HUD displays:  
+
 - Name, ammo type, icon, fire mode, current mag/ammo count.  
 
-------  
+---
 
 ##### Attributes (Inventory Tooltip)  
 
@@ -95,12 +103,13 @@ HUD displays:
 - Example: AK-47 (8.5 damage, 20% penetration) deals 80% regular damage (affected by armor) + 20% true damage.  
 - Penetration >100% allows bullet passthrough.  
 
-------  
+---
 
 ##### Leveling  
+
 Gain XP by dealing damage/killing mobs. Every **2 levels** grant 1 upgrade point (max 99).  
 
-------  
+---
 
 ##### Hit Mechanics  
 
@@ -116,17 +125,18 @@ Inspired by *Destiny 2*’s Perk system. There are 3 perk types: **Ammo**, **Fun
 ##### Gun Reforge Table
 
 Crafted with **Ancient CPU** (found in Ancient Cities).  
+
 - Left slot: Place guns.  
 - Middle slots: Insert perks. Use +/- buttons to adjust perk levels (The max level is 50).  
 - Click "Reforge" to apply. Removing perks refunds upgrade points.  
 
-------  
+---
 
 ##### Perks Effects  
 
 Perks alter weapon stats (e.g., *Armor-Piercing Rounds* increases bullet velocity but reduces damage). Hold **Shift** to view perk details in tooltips.  
 
-------  
+---
 
 ##### Obtaining Perks
 
@@ -156,7 +166,7 @@ Some perks are craftable; others are sold by **Armorer Villagers** (also trade a
 - Uses vanilla arrows.  
 - Hip-fire: Shotgun spread. Aimed: Single projectile.  
 
-##### M79 Grenade Launcher 
+##### M79 Grenade Launcher
 
 - Uses 40mm grenades.  
 
@@ -194,7 +204,7 @@ Added minerals:
 **Bullet Protection**: Reduces projectile damage (vanilla, Superb Warfare, and TAC-Z bullets). Durability affects protection.  
 **Note**: Optifine breaks armor models!  
 
-------  
+---
 
 ##### Armor Plates  
 
@@ -208,11 +218,11 @@ Most vehicles are stored in **Containers**. Use a **Crowbar** to deploy/retrieve
 
 Most vehicles need power to work. Put down a **Charge Station** and then insert food or fuel, or just power the charge station with other mod's devices, then it will charge nearby vehicles.
 
-#### Seat Change
+##### Seat Change
 
-On multi-seat vehicles, you can press num keys while sneaking to change your seat. 
+On multi-seat vehicles, you can press num keys while sneaking to change your seat.
 
-#### Weapons
+##### Weapons
 
 When weapons are available on one seat, you can press num keys or scroll your mouse wheel to change your current weapon.
 
@@ -232,3 +242,14 @@ You can also put a creative ammo box in YOUR inventory to provide infinity ammo.
 
 - Adjust elevation (20–89°) and horizontal aim while sneaking.  
 - Right-click with mortar shells to fire.
+- Right-click while sneaking to change its direction
+
+#### Others
+
+##### Target
+
+Right-click a block with the target item to deploy a target entity. A target entity has 40 health, and it will fall down when its health reaches zero, then it will restore after 2 seconds.
+
+Right-click while sneaking to remove the target. Right-click while not sneaking to adjust its direction.
+
+When you deal damage to the target, you can see the current damage value and the distance between you and the target in the chat bar.
