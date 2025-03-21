@@ -1,3 +1,4 @@
+**[English](https://github.com/Mercurows/SuperbWarfare/wiki)** | [中文](https://github.com/Mercurows/SuperbWarfare/wiki/主页)
 
 Note: This wiki is still WIP
 
