@@ -253,3 +253,15 @@ Right-click a block with the target item to deploy a target entity. A target ent
 Right-click while sneaking to remove the target. Right-click while not sneaking to adjust its direction.
 
 When you deal damage to the target, you can see the current damage value and the distance between you and the target in the chat bar.
+
+##### Radar
+
+Radar has three modes. To use the radar, first you need to charge it. Just put a charge station aside it. While scanning, entities will show up in the radar's GUI, you can click on the entities for more info. You can also put a firing parameters at the slot, and then press the rightmost button to fill in the entity's coordinate.
+
+Normal Mode: the radar will scan nearby entities within 96 blocks. Consumes energy. 
+
+Wider Mode: press the left button to activate this mode. In wider mode, radar will consume more energy, and will scan nearby entities within 128 blocks.
+
+Alert Mode: press the middle button to activate this mode. In this mode, the radar will give entities within 64 blocks glowing effect.
+
+Guidance Mode: press the right button to activate this mode. In this mode, when u selected an entity, press the rightmost button to set the entity as the target for nearby laser defense towers within 16 blocks.
